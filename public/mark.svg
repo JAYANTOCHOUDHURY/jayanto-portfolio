@@ -1,0 +1,12 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="none">
+ <title>Jayanto Choudhury</title>
+ <defs>
+  <linearGradient id="sky" x1="9" y1="0" x2="49" y2="61" gradientUnits="userSpaceOnUse"><stop stop-color="#88e1ff"/><stop offset=".47" stop-color="#357aff"/><stop offset="1" stop-color="#2035cc"/></linearGradient>
+  <linearGradient id="ice" x1="33" y1="23" x2="44" y2="43" gradientUnits="userSpaceOnUse"><stop stop-color="#c8f1ff"/><stop offset="1" stop-color="#85daff"/></linearGradient>
+ </defs>
+ <path d="M28 3Q32 1 36 3L56 14Q60 16 60 21V43Q60 48 56 50L36 61Q32 63 28 61L8 50Q4 48 4 43V21Q4 16 8 14Z" fill="url(#sky)"/>
+ <path d="M6 17 32 32 58 17Q60 19 60 22V43Q60 48 56 50L36 61Q32 63 28 61L8 50Q4 48 4 43V21Q4 19 6 17Z" fill="#051e93" opacity=".5"/>
+ <path d="M10 20 32 8 54 20M9 44 32 56 55 44" stroke="#a6dbff" stroke-width="1.5" stroke-linejoin="round" opacity=".6"/>
+ <path fill="white" d="M18 21H33L29 36Q27 43 20 43H10L11.6 37H19Q22 37 22.8 34L24.7 27H16.4Z"/>
+ <path fill="url(#ice)" d="M54 21H42Q36 21 34 27L31.5 36Q30 43 37 43H48L49.7 37H40Q38.1 37 38.7 35L40.3 29Q40.8 27 43 27H52.4Z"/>
+</svg>
